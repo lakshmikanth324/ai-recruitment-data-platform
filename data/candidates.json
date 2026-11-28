@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Asha Rao",
+    "summary": "Python data engineer building Spark and Airflow pipelines on AWS",
+    "skills": ["python", "sql", "spark", "airflow", "aws", "postgresql"],
+    "years_experience": 6,
+    "seniority": "senior",
+    "location": "Bengaluru"
+  },
+  {
+    "name": "Vikram Shah",
+    "summary": "GenAI engineer developing RAG applications and vector search systems",
+    "skills": ["python", "llm", "rag", "genai", "opensearch"],
+    "years_experience": 4,
+    "seniority": "mid",
+    "location": "Pune"
+  },
+  {
+    "name": "Meera Iyer",
+    "summary": "Distributed data platform engineer using Ray and Dagster",
+    "skills": ["python", "ray", "dagster", "sql", "aws"],
+    "years_experience": 8,
+    "seniority": "lead",
+    "location": "Bengaluru"
+  }
+]
